@@ -1,0 +1,130 @@
+/* Your styles here */
+#logoHeader {
+  background-color: rgb(20, 24, 46);
+}
+
+#logoHeader img {
+  width: 12em;
+  padding-left: 2em;
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+}
+
+#navBar {
+  background-color: rgb(35, 42, 85);
+  height: 2em;
+}
+
+#backGroundSection {
+  background-color: rgb(238, 235, 235);
+}
+
+.textColor {
+  color: white;
+}
+
+#navBar span {
+  display: inline-block;
+  padding-top: 0.5em;
+  padding-left: 2em;
+}
+
+#mainSection {
+  margin-top: 2em;
+  margin-left: 2em;
+  margin-right: 2em;
+}
+
+.textAlign {
+  text-align: center;
+}
+
+#firstDiv {
+  background-color: orange;
+  height: 2em;
+}
+
+#firstDiv p {
+  padding-top: 0.5em;
+}
+
+#secondDiv {
+  margin-top: 2em;
+  background-image: url("../images/bg-image.png");
+  height: 12em;
+}
+
+#title {
+  padding-top: 2em;
+  font-size: 2em;
+}
+
+#subtitle {
+  margin-top: 1em;
+  font-size: larger;
+}
+
+#thirdDiv {
+  margin-top: 2em;
+  background-color: white;
+  padding-left: 1.5em;
+  height: 23.5em;
+}
+
+#thirdDiv img {
+  float: left;
+  height: 18em;
+  width: 17em;
+  border-radius: 5%;
+  /* Non è perfetto il margine destro dell'ultima foto, se ho tempo ci torno dopo */
+  margin-right: 5.38em;
+  box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+#thirdDiv span {
+  display: inline-block;
+  padding-top: 1em;
+}
+
+#firstSpan {
+  margin-right: 1em;
+  font-size: 1.3em;
+}
+
+#secondSpan {
+  color: rgb(8, 88, 96);
+  padding-bottom: 1em;
+  font-weight: bold;
+}
+
+#lastsDiv img {
+  width: 100%;
+  margin-top: 2em;
+}
+
+#lastsDiv span {
+  padding-left: 1em;
+}
+
+.secondSpanStyle {
+  color: rgb(8, 88, 96);
+  font-weight: bold;
+}
+
+.firstSpanStyle {
+  font-size: 1.3em;
+}
+
+a {
+  display: inline-block;
+  padding-top: 0.5em;
+}
+
+.lastDiv {
+  height: 9em;
+  padding-top: 3em;
+}
+
+.divMargin {
+  margin-top: 3em;
+}
